@@ -7,3 +7,4 @@ The essence of the project is to build a NXT Lego robot that manages three engin
  (null)
 ### Second iteration
  Second iteration is about create a simple software to connect NXT Lego receiver via Bluetooth using Android device and also send messages to it by LCP (Lego Communication Protocol) about speed and states of engines. 
+[MOVIE](https://vimeo.com/117808182)
